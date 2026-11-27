@@ -1,22 +1,31 @@
-### Pedro Vieira
+<div align="center">
 
-3rd-year BSc in Informatics and Computing Engineering (L.EIC) student at **FEUP** (University of Porto).  
-Software Developer at **IEEE UP Student Branch (EMBS)**, working on a predictive clinical dashboard for the Adult Emergency Department at **ULS São João**.
+# Pedro Vieira
 
-Interested in full-stack web development, low-level systems programming, and applying software engineering to healthcare technology. Currently looking for a **Software Engineering Internship** (curricular or summer 2027).
+Informatics & Computing Engineering @ [FEUP](https://www.up.pt/feup/pt/) · Porto, Portugal
 
----
+[LinkedIn](https://linkedin.com/in/pedro-cvieira) &nbsp;·&nbsp; [Email](mailto:pedrocostavieira7@gmail.com)
 
-#### Technical Stack
+</div>
 
-- **Languages:** C, C++, Python, Java, JavaScript, PHP, SQL
-- **Frameworks & Databases:** Laravel, Firebase, PostgreSQL, SQLite, HTML/CSS
-- **Tools & Testing:** Git, GitHub, Docker, Linux, Android Studio, Figma, Maestro, JUnit, Mockito, PIT
-- **Practices:** Unix/Linux System Programming, Design Patterns, Agile/Scrum
+## About
 
----
+3rd-year Informatics and Computing Engineering (L.EIC) student at [FEUP](https://www.up.pt/feup/pt/), focused on software engineering, full-stack web development, and low-level systems programming, with a particular interest in building technology for the healthcare sector.
 
-#### Links
+Software Developer at **IEEE UP Student Branch (EMBS Chapter)**, collaborating in a multidisciplinary team of engineers, bioengineers, and medical doctors on a predictive clinical dashboard for the Adult Emergency Department at **ULS São João**. My work spans requirements elicitation, interactive prototyping, and defining the web architecture to integrate Machine Learning models trained on historical hospital data.
 
-- [LinkedIn](https://linkedin.com/in/pedro-cvieira)
-- [Email](mailto:pedrocostavieira7@gmail.com)
+Currently looking for a **Software Engineering Internship** (curricular or summer 2027).
+
+**Languages:** C · C++ · Python · Java · JavaScript · PHP · SQL  
+**Frameworks & Databases:** Laravel · Firebase · PostgreSQL · SQLite · HTML/CSS
+
+## Featured projects
+
+<p align="center">
+  <a href="https://github.com/pc-vieira"><img alt="Low-Level 2D Cooperative Game" src="cards/lcom-duo.svg" width="49%"></a>
+  <a href="https://github.com/pc-vieira"><img alt="Gym Management Platform" src="cards/gym-platform.svg" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/pc-vieira/DA-Max-Flow"><img alt="Conference Reviewer Optimizer" src="cards/da-max-flow.svg" width="49%"></a>
+  <a href="https://github.com/pc-vieira"><img alt="Maze Escape" src="cards/maze-escape.svg" width="49%"></a>
+</p>
