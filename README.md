@@ -1,16 +1,22 @@
-## Hi there 👋
+### Pedro Vieira
 
-<!--
-**pc-vieira/pc-vieira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year BSc in Informatics and Computing Engineering (L.EIC) student at **FEUP** (University of Porto).  
+Software Developer at **IEEE UP Student Branch (EMBS)**, working on a predictive clinical dashboard for the Adult Emergency Department at **ULS São João**.
 
-Here are some ideas to get you started:
+Interested in full-stack web development, low-level systems programming, and applying software engineering to healthcare technology. Currently looking for a **Software Engineering Internship** (curricular or summer 2027).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Technical Stack
+
+- **Languages:** C, C++, Python, Java, JavaScript, PHP, SQL
+- **Frameworks & Databases:** Laravel, Firebase, PostgreSQL, SQLite, HTML/CSS
+- **Tools & Testing:** Git, GitHub, Docker, Linux, Android Studio, Figma, Maestro, JUnit, Mockito, PIT
+- **Practices:** Unix/Linux System Programming, Design Patterns, Agile/Scrum
+
+---
+
+#### Links
+
+- [LinkedIn](https://linkedin.com/in/pedro-cvieira)
+- [Email](mailto:pedrocostavieira7@gmail.com)
