@@ -10,7 +10,7 @@ Informatics & Computing Engineering @ [FEUP](https://www.up.pt/feup/pt/) · Port
 
 ## About
 
-3rd-year Informatics and Computing Engineering (L.EIC) student at [FEUP](https://www.up.pt/feup/pt/), focused on software engineering, full-stack web development, and low-level systems programming, with a particular interest in building technology for the healthcare sector.
+3rd-year Informatics and Computing Engineering (L.EIC) student at **FEUP**, focused on software engineering, full-stack web development, and low-level systems programming, with a particular interest in building technology for the healthcare sector.
 
 Software Developer at **IEEE UP Student Branch (EMBS Chapter)**, collaborating in a multidisciplinary team of engineers, bioengineers, and medical doctors on a predictive clinical dashboard for the Adult Emergency Department at **ULS São João**. My work spans requirements elicitation, interactive prototyping, and defining the web architecture to integrate Machine Learning models trained on historical hospital data.
 
