@@ -1,12 +1,11 @@
-<div align="center">
+<p align="center">
+  <img src="cards/header.svg" alt="Pedro Vieira" width="100%" />
+</p>
 
-# Pedro Vieira
-
-Informatics & Computing Engineering @ [FEUP](https://www.up.pt/feup/pt/) · Porto / Viana do Castelo, Portugal
-
-[LinkedIn](https://linkedin.com/in/pedro-cvieira) &nbsp;·&nbsp; [Email](mailto:pedrocostavieira7@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/pedro-cvieira"><img src="cards/btn-linkedin.svg" alt="LinkedIn" height="32" /></a>&nbsp;&nbsp;
+  <a href="mailto:pedrocostavieira7@gmail.com"><img src="cards/btn-email.svg" alt="Email" height="32" /></a>
+</p>
 
 ## About
 
