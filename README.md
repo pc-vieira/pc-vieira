@@ -9,11 +9,11 @@
 
 ## About
 
-3rd-year Informatics and Computing Engineering (L.EIC) student at **FEUP**, focused on software engineering, full-stack web development, and low-level systems programming, with a particular interest in building technology for the healthcare sector.
+3rd-year Informatics and Computing Engineering (L.EIC) student at [FEUP](https://www.up.pt/feup/pt/), interested in solving real-world problems through software engineering across different domains, from low-level systems and algorithms to full-stack and data-driven applications.
 
-Software Developer at **IEEE UP Student Branch (EMBS Chapter)**, collaborating in a multidisciplinary team of engineers, bioengineers, and medical doctors on a predictive clinical dashboard for the Adult Emergency Department at **ULS São João**. My work spans requirements elicitation, interactive prototyping, and defining the web architecture to integrate Machine Learning models trained on historical hospital data.
+Software Developer at **IEEE UP Student Branch (EMBS Chapter)**, collaborating in a multidisciplinary team of engineers, bioengineers, and medical doctors on a predictive clinical dashboard for the Adult Emergency Department at **ULS São João**. My work spans requirements elicitation, interactive prototyping, and defining the system architecture to integrate Machine Learning models trained on historical hospital data.
 
-Currently looking for a **Software Engineering Internship** (curricular or summer 2027).
+Open to **Software Engineering Internships** (curricular or summer 2027).
 
 **Languages:** C · C++ · Python · Java · JavaScript · PHP · SQL  
 **Frameworks & Databases:** Laravel · Firebase · PostgreSQL · SQLite · HTML/CSS
