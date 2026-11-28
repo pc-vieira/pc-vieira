@@ -22,10 +22,10 @@ Currently looking for a **Software Engineering Internship** (curricular or summe
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/pc-vieira"><img alt="Low-Level 2D Cooperative Game" src="cards/lcom-duo.svg" width="49%"></a>
-  <a href="https://github.com/pc-vieira"><img alt="Gym Management Platform" src="cards/gym-platform.svg" width="49%"></a>
+  <a href="https://github.com/pc-vieira/lcom-duo"><img alt="Low-Level 2D Cooperative Game" src="cards/lcom-duo.svg" width="49%"></a>
+  <a href="https://github.com/pc-vieira/gym-management-platform"><img alt="Gym Management Platform" src="cards/gym-platform.svg" width="49%"></a>
 </p>
 <p align="center">
   <a href="https://github.com/pc-vieira/DA-Max-Flow"><img alt="Conference Reviewer Optimizer" src="cards/da-max-flow.svg" width="49%"></a>
-  <a href="https://github.com/pc-vieira"><img alt="Maze Escape" src="cards/maze-escape.svg" width="49%"></a>
+  <a href="https://github.com/pc-vieira/maze-escape"><img alt="Maze Escape" src="cards/maze-escape.svg" width="49%"></a>
 </p>
