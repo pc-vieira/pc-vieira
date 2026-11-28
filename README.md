@@ -2,7 +2,7 @@
 
 # Pedro Vieira
 
-Informatics & Computing Engineering @ [FEUP](https://www.up.pt/feup/pt/) · Porto, Portugal
+Informatics & Computing Engineering @ [FEUP](https://www.up.pt/feup/pt/) · Porto / Viana do Castelo, Portugal
 
 [LinkedIn](https://linkedin.com/in/pedro-cvieira) &nbsp;·&nbsp; [Email](mailto:pedrocostavieira7@gmail.com)
 
